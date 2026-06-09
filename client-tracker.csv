@@ -1,0 +1,21 @@
+Client Name,Company,Project Name,Status,Start Date,Due Date,Budget (USD),Invoiced,Paid,Primary Contact Email,Notes
+Acme Corp,Acme Corp,Brand Website Redesign,Active,2025-01-15,2025-03-01,4500,4500,4500,sarah@acme.com,Final payment received
+Bright Ideas,Bright Ideas Ltd,SEO Content Package,Active,2025-02-01,2025-02-28,1200,1200,0,james@brightideas.com,Invoice sent 2025-02-28 -- follow up
+Chen Consulting,Chen Consulting,Monthly Retainer,Active,2025-01-01,2025-12-31,800,2400,2400,linda.chen@chenconsulting.com,Monthly recurring
+Delta Startup,Delta Inc,MVP Landing Page,Completed,2024-11-01,2024-12-15,2200,2200,2200,mike@deltainc.io,Project complete
+Echo Agency,Echo Media Group,Social Media Templates,On Hold,2025-02-10,,600,0,0,petra@echomedia.com,Client paused -- waiting on brief
+Fenwick Retail,Fenwick Retail Pty,Email Campaign Setup,Lead,,,1800,0,0,dan.fenwick@fenwick.com.au,Proposal sent 2025-03-01
+Goldfield Partners,Goldfield Partners,Financial Dashboard,Active,2025-03-01,2025-04-15,3500,1750,1750,anna.gold@goldfieldpartners.com,50% deposit paid
+Halo Fitness,Halo Fitness Studio,App UI Mockups,Completed,2024-10-15,2024-11-30,1600,1600,1600,tom@halofitness.com.au,Delivered and approved
+Iris Designs,Iris Designs Co,Logo and Brand Kit,Active,2025-03-10,2025-04-01,950,0,0,iris@irisdesigns.co,In progress
+Janko Tech,Janko Technologies,API Integration,Lead,,,5000,0,0,ceo@jankotech.com,Discovery call booked 2025-03-15
+Kaleidoscope Events,Kaleidoscope Events,Event Registration Site,Active,2025-02-20,2025-03-30,2800,1400,1400,kat@kaleidoscopeevents.com.au,First milestone complete
+Lakeview Properties,Lakeview Properties,Property Listings Template,Completed,2024-09-01,2024-10-01,700,700,700,paul@lakeviewprop.com.au,Completed -- good reference client
+Metro Cafe,Metro Cafe Group,Menu Design + Digital,Active,2025-03-05,2025-03-25,450,450,0,hello@metrocafe.com.au,Invoice outstanding
+Nexus Labs,Nexus Labs Pty Ltd,Research Report,On Hold,2025-01-20,,3200,0,0,dr.wu@nexuslabs.com,Waiting on data from client
+Orbit Marketing,Orbit Marketing Agency,White-label Content,Active,2025-02-15,2025-06-30,6000,2000,2000,charlie@orbitmarketing.com,Monthly retainer -- 3 of 6 months done
+Pinnacle Coaching,Pinnacle Coaching,Course Platform Setup,Lead,,,2400,0,0,sam@pinnaclecoaching.com.au,Intro call done
+Quartz Studio,Quartz Creative Studio,Brand Guidelines Doc,Completed,2024-12-01,2024-12-20,1100,1100,1100,jo@quartzstudio.com,Delivered on time
+Riverside Clinic,Riverside Medical,Patient Intake Forms,Active,2025-03-01,2025-04-15,1800,900,900,admin@riversideclinic.com.au,50% deposit
+Sunset Travels,Sunset Travel Agency,Booking System Docs,Lead,,,900,0,0,ops@sunsettravels.com.au,Awaiting approval to proceed
+Thornwood Builders,Thornwood Builders,Project Tracker Template,Completed,2024-11-15,2024-12-01,500,500,500,build@thornwoodbuilders.com.au,Repeat client -- strong relationship
